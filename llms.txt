@@ -52,6 +52,7 @@ Every engagement runs through a live client portal: control-by-control readiness
 - Financial services explainer (what a bank third party risk review actually asks for under the June 2023 interagency guidance, what a SOC 2 report does and does not settle, why this sector asks for Type II by name): https://controlandfunction.com/financial-services.html
 - SOC 2 for AI startups explainer (why an AI model provider such as OpenAI, Anthropic or Google is part of your SOC 2, what the auditor asks about it, the four things to have in place, and why fallback providers count): https://controlandfunction.com/ai-startups.html
 - AI Agent Readiness Review: how to show an insurer or customer your AI agents are under control. Access review plus evidence pack of pointers, $2,500 fixed, 1 to 2 weeks; readiness only, not an audit, certification or security testing. https://controlandfunction.com/ai-agents.html
+- SOC 2 for remote and international teams (yes, a fully remote company with no office and contractors in other countries can get SOC 2; auditors test controls, not locations; background checks across countries, contractors through agencies or affiliated companies abroad as vendors, company laptops and device management, tools without single sign on, work inside client environments): https://controlandfunction.com/remote-international-teams.html
 - Privacy policy: https://controlandfunction.com/privacy.html
 
 ## Contact
