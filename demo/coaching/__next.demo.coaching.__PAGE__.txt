@@ -1,0 +1,8 @@
+1:"$Sreact.fragment"
+2:I[2797,["/demo/_next/static/chunks/05-c3ty_6dwfk.js","/demo/_next/static/chunks/3igxyd8g9nv0_.js","/demo/_next/static/chunks/14mrh2-p_w84d.js","/demo/_next/static/chunks/32502y3tneh_z.js"],"DemoLangProvider"]
+3:I[2797,["/demo/_next/static/chunks/05-c3ty_6dwfk.js","/demo/_next/static/chunks/3igxyd8g9nv0_.js","/demo/_next/static/chunks/14mrh2-p_w84d.js","/demo/_next/static/chunks/32502y3tneh_z.js"],"LANG_PENDING_SCRIPT"]
+4:I[19608,["/demo/_next/static/chunks/05-c3ty_6dwfk.js","/demo/_next/static/chunks/3igxyd8g9nv0_.js","/demo/_next/static/chunks/14mrh2-p_w84d.js","/demo/_next/static/chunks/32502y3tneh_z.js"],"DemoBody"]
+5:I[97367,["/demo/_next/static/chunks/05-c3ty_6dwfk.js","/demo/_next/static/chunks/3igxyd8g9nv0_.js","/demo/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+6:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"zhTitle":"演示工作区，AI 公司 | Control and Function","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$3"}}],["$","$L4",null,{"slug":"demo-ai"}]]}],[["$","script","script-0",{"src":"/demo/_next/static/chunks/32502y3tneh_z.js","async":true}]],["$","$L5",null,{"children":["$","$6",null,{"name":"Next.MetadataOutlet","children":"$@7"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"gJvs2NWsv9eRR1R5wvGfj"}
+7:null

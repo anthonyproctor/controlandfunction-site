@@ -15,3 +15,13 @@ exclude:
   - "*.sh"
   - .gitignore
   - .npmrc
+
+# The static demo under /demo/ (built by the portal repo's
+# scripts/build-static-demo.sh) needs files whose names start with "_", which
+# Jekyll skips by default. Matched by file name, so only these come through.
+include:
+  - _next
+  - "__next.*"
+  - _buildManifest.js
+  - _ssgManifest.js
+  - _clientMiddlewareManifest.js
