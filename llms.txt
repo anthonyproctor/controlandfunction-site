@@ -1,6 +1,6 @@
 # Control and Function
 
-> SOC 2 readiness consulting for companies whose buyers have started asking for a report. Operator-led, fixed price, fully remote, Denver-based. HIPAA, ISO 27001, and FERPA-driven buyer requirements mapped into the same SOC 2 control set.
+> SOC 2 readiness consulting for companies whose buyers have started asking for a report. Fixed price, one practitioner start to finish, fully remote, Denver-based. HIPAA, ISO 27001, and FERPA-driven buyer requirements mapped into the same SOC 2 control set.
 
 ## What we do
 
@@ -8,9 +8,11 @@ Control and Function is a compliance readiness practice. We prepare companies fo
 
 ## Service offerings
 
-- **SOC 2 Readiness Coaching** ($8K starting, 4 to 8 weeks): Office hours, document review, control guidance, and auditor liaison support while the client's team drives the work, plus setup of the client's own AI assistant to work the readiness checklist with them. Built for early-stage companies.
-- **Full SOC 2 Readiness** ($15K starting, 12 to 16 weeks, fixed price): We drive the program end to end. Policies, control implementation, evidence collection, vendor reviews, pre-audit walkthrough, and a clean handoff to the audit firm.
-- **Managed Compliance Retainer** ($1.5K to $5K per month): Evidence upkeep, control monitoring, vendor reviews, security questionnaire support, and Type II observation-window discipline between audits.
+- **Readiness Diagnostic** ($1,500 through January 31, 2027 for the first three clients, regularly $2,500; about 2 weeks): An independent read of where you stand. Credits in full against a larger engagement within 60 days.
+- **Small Company SOC 2 Package** ($3,500 flat, up to 15 people): SOC 2 Type I readiness on the Security criteria. Policies, system description and evidence list drafted, reviewed by a person, with a check before the audit. The audit is paid to an independent CPA firm.
+- **SOC 2 Readiness Coaching** ($5K starting, 4 to 8 weeks): Office hours, document review, control guidance, and auditor liaison support while the client's team drives the work, plus setup of the client's own AI assistant to work the readiness checklist with them. Built for early-stage companies.
+- **Full SOC 2 Readiness** ($10K starting, 12 to 16 weeks, fixed price): We drive the program end to end. Policies, control implementation, evidence collection, vendor reviews, pre-audit walkthrough, and a clean handoff to the audit firm.
+- **Managed Compliance** (from $750 per month): One practitioner who knows your program handles customer security questionnaires, access reviews, vendor checks, AI questions from buyers and auditor requests. No SOC 2 report needed to start.
 - **Prepaid Hours** (10 hours for $1,500 or 20 for $2,800, used within 12 months): For teams that want someone to call instead of a monthly retainer, or help past the scope of a coaching engagement.
 - **Dual Framework** (scoped individually): SOC 2 + HIPAA for healthcare buyers, SOC 2 + ISO 27001 for enterprise and international deals, and FERPA-aware programs for ed-tech companies selling into universities and K-12.
 
